@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-23T19:12:45.543138+00:00",
+  "updated_at_utc": "2026-11-30T20:11:19.627213+00:00",
   "collection_updated_at_utc": "2026-11-17T19:10:08.707990+00:00",
   "retry_not_before_utc": null,
   "collection_state": "completed_with_unavailable",
@@ -4971,6 +4971,51 @@
       "reading_scope": null,
       "publisher": "Gleiten tv",
       "channel_id": "UCnazyqTEzCK5L7pBwMkX4-w",
+      "activity": null
+    },
+    {
+      "video_id": "kmdl0ccJSXo",
+      "title": "Duotone Trace 2027 Test | Trace vs Sky Style &amp; Skybrid",
+      "language": null,
+      "collection": "new",
+      "analysis": "needs_qualification",
+      "integration": "pending",
+      "claims": 0,
+      "discovered_on": "2026-09-04",
+      "review_kind": null,
+      "reading_scope": null,
+      "publisher": "Surfesjappa",
+      "channel_id": "UCfgf_9HGave7EeGsIzdwBiw",
+      "activity": null
+    },
+    {
+      "video_id": "egjvqbbNyCY",
+      "title": "NEW Midi Pro Board Review: Lighter, Faster, Better Foil Connection !",
+      "language": null,
+      "collection": "new",
+      "analysis": "needs_qualification",
+      "integration": "pending",
+      "claims": 0,
+      "discovered_on": "2026-09-01",
+      "review_kind": null,
+      "reading_scope": null,
+      "publisher": "Noé CANTALOUBE",
+      "channel_id": "UCxARimUx-EMbqOyw27Ey2kA",
+      "activity": null
+    },
+    {
+      "video_id": "zK6tXp7nyDY",
+      "title": "Wingfoil Board mit 3 kg von Air Inside! Stabil oder Bruch, Langzeit Test? Wingcollege",
+      "language": null,
+      "collection": "new",
+      "analysis": "needs_qualification",
+      "integration": "pending",
+      "claims": 0,
+      "discovered_on": "2026-03-01",
+      "review_kind": null,
+      "reading_scope": null,
+      "publisher": "Surfschule Norddeich",
+      "channel_id": "UCAgphDv52mj7tvCEl2OOlFQ",
       "activity": null
     }
   ],
