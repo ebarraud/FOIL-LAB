@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-07T20:44:07.404805+00:00",
+  "updated_at_utc": "2026-12-15T03:32:27.387311+00:00",
   "collection_updated_at_utc": "2026-11-17T19:10:08.707990+00:00",
   "retry_not_before_utc": null,
   "collection_state": "completed_with_unavailable",
@@ -5076,6 +5076,36 @@
       "reading_scope": null,
       "publisher": "Green Hat Kiteboarding",
       "channel_id": "UCCVDlfx6KSGc6ME3CAi0e2A",
+      "activity": null
+    },
+    {
+      "video_id": "Buahm-Oh3Ms",
+      "title": "CABRINHA FOIL RANGE REVIEW (DOMANI/WHIPPIT/PRESTIGE/REBOUND)",
+      "language": null,
+      "collection": "new",
+      "analysis": "needs_qualification",
+      "integration": "pending",
+      "claims": 0,
+      "discovered_on": "2026-12-11",
+      "review_kind": null,
+      "reading_scope": null,
+      "publisher": "Hadou BRUNNER",
+      "channel_id": "UCsDKrp7NgTlMDC-0roAY2gw",
+      "activity": null
+    },
+    {
+      "video_id": "tYxcE3rLpSk",
+      "title": "CORE HALO PRO 2 - WING REVIEW",
+      "language": null,
+      "collection": "new",
+      "analysis": "needs_qualification",
+      "integration": "pending",
+      "claims": 0,
+      "discovered_on": "2026-12-08",
+      "review_kind": null,
+      "reading_scope": null,
+      "publisher": "Hadou BRUNNER",
+      "channel_id": "UCsDKrp7NgTlMDC-0roAY2gw",
       "activity": null
     }
   ],
